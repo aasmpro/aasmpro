@@ -1,15 +1,8 @@
-Hi! I’m a Senior Software Engineer with 9+ years of experience, mostly focused on web development and leading technical teams.
+Hi! I’m [Ross](https://amiri.cc), a Senior Software Engineer with 9+ years of experience, mostly focused dev tools, web development, and automations!
 
-I am available to [![Chat](https://img.shields.io/badge/-Chat-fbf1c7?style=flat)](mailto:aasmpro@gmail.com) about anything related to tech. it's always a pleasure to meet new people ;]
+I am available to [Chat](mailto:aasmpro@gmail.com) about anything related to tech. it's always a pleasure to talk tech! ;]
 
-Join me to play [![Chess](https://img.shields.io/badge/-Chess-79740e?style=flat)](https://www.chess.com/member/aasmpro) or [![Dota2](https://img.shields.io/badge/-Dota2-9d0006?style=flat)](https://steamcommunity.com/id/aasmpro/)
-
-[![Personal Site](https://img.shields.io/badge/-PersonalSite-000000?style=flat&logo=Headspace&logoColor=fbf1c7)](https://amiri.cc)
-[![StackOverflow](https://img.shields.io/badge/-StackOverflow-af3a03?style=flat&logo=stackoverflow&logoColor=fbf1c7)](https://stackoverflow.com/users/6484831/aasmpro)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-076678?style=flat&logo=Linkedin&logoColor=fbf1c7)](https://www.linkedin.com/in/aasmpro/)
-[![Instagram](https://img.shields.io/badge/-Instagram-9d0006?style=flat&logo=Instagram&logoColor=fbf1c7)](https://www.instagram.com/aasmpro/)
-[![Twitter](https://img.shields.io/badge/-Twitter-458588?style=flat&logo=twitter&logoColor=fbf1c7)](https://twitter.com/aasmpro)
-[![Telegram](https://img.shields.io/badge/-Telegram-076678?style=flat&logo=telegram&logoColor=fbf1c7)](https://telegram.me/aasmpro/)
+Join me to play [Chess](https://www.chess.com/member/aasmpro) or [Dota2](https://steamcommunity.com/id/aasmpro/), Find me at [StackOverflow](https://stackoverflow.com/users/6484831/aasmpro), [Linkedin](https://www.linkedin.com/in/aasmpro/)
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=aasmpro&count_private=true&show_icons=true&include_all_commits=true&hide_title=true&theme=gruvbox&bg_color=000000&border_color=000000&text_color=f9f5d7)](https://github.com/anuraghazra/github-readme-stats)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aasmpro&layout=compact&langs_count=6&hide=c%23,css,html&hide_title=true&theme=gruvbox&bg_color=000000&border_color=000000&text_color=f9f5d7)](https://github.com/anuraghazra/github-readme-stats)
