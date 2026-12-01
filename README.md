@@ -1,4 +1,4 @@
-Hi! I’m [Ross](https://amiri.cc), a Senior Software Engineer with 9+ years of experience, mostly focused dev tools, web development, and automations!
+Hi! I’m [Ross](https://amiri.cc), a Senior Software Engineer with 9+ years of experience, mostly focused on dev tools, web development, and automations!
 
 I am available to [Chat](mailto:aasmpro@gmail.com) about anything related to tech. it's always a pleasure to talk tech! ;]
 
